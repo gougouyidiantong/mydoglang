@@ -1,0 +1,18 @@
+[project]
+name = "mydoglang"
+version = "2.0.0"
+description = "🐶狗狗中文编程语言，简易中文脚本解释器"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+  { name = "刘雨晨", email = "gougouyidiantong@qq.com" }
+]
+requires-python = ">=3.9"
+dependencies = [
+    "mydoglib",
+    "mycatlib"
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
